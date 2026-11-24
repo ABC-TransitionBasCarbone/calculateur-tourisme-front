@@ -39,7 +39,10 @@ export const questionTexts: Record<TerritoriesType, QuestionText> = {
   'flandre-rurale': {},
   'grand-amiénois': {},
   'grand-beauvaisis': {},
-  'grand-laonnois': {},
+  'grand-laonnois': {
+    localisation: 'dans le Grand Laonnois',
+    territoire: 'Grand Laonnois'
+  },
   hainaut: {},
   'lens-hénin': {},
   liancourtois: {},

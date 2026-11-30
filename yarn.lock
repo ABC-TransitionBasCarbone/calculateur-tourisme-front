@@ -2,10 +2,10 @@
 # yarn lockfile v1
 
 
-"@abc-transitionbascarbone/calculateur-tourisme@^1.0.30":
-  version "1.0.30"
-  resolved "https://registry.yarnpkg.com/@abc-transitionbascarbone/calculateur-tourisme/-/calculateur-tourisme-1.0.30.tgz#50912b57fc5b9e5ad4bc8bdc8b3c285fca218445"
-  integrity sha512-NyxdcrOjqgD7fK/VRVqVH9pRonLiuA/cqaY/dkQMGkn8xq0xbt9+wvTZgSWVz2AeMaf75TxykONvFjycE38USg==
+"@abc-transitionbascarbone/calculateur-tourisme@^1.0.31":
+  version "1.0.31"
+  resolved "https://registry.yarnpkg.com/@abc-transitionbascarbone/calculateur-tourisme/-/calculateur-tourisme-1.0.31.tgz#1ce3d5346081fefcc8923313a3ffb4c8453ba3dc"
+  integrity sha512-p1fydpytPfxbb2/o4l/EHuPGrUtrHvZeFZNdTKw4wEG8map4QRA5E+FydAFV/vLGjklD7BKfCRQxwLHoaZKqhg==
 
 "@alloc/quick-lru@^5.2.0":
   version "5.2.0"

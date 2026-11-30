@@ -119,9 +119,9 @@ export const homePageTexts: Record<TerritoriesType, HomePageText> & Record<'gene
   'grand-beauvaisis': {},
   'grand-laonnois': {
     backgroundImage: {
-      src: '/images/territoires/laonnois/fond.png',
-      width: 816,
-      height: 370,
+      src: '/images/territoires/laonnois/fond.jpg',
+      width: 13804,
+      height: 3924,
     },
     additionnalPartners: [
       {
